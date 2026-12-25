@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex">
+<title>Request mediation | Riverbend</title><link rel="stylesheet" href="../style.css">
+<link rel="alternate" hreflang="es" href="../es/request.html"></head><body>
+<a class="skip" href="#main">Skip to content</a><div class="note">Sample website by Lamar Owens. Riverbend is not a real organization.</div>
+<header><div class="w"><a class="logo" href="index.html">Riverbend</a><nav aria-label="Main"><a href="index.html#how">How it works</a><a href="index.html#services">Services</a><a href="index.html#faq">Questions</a><a href="request.html">Request mediation</a></nav><a class="lang" lang="es" hreflang="es" href="../es/request.html">Español</a></div></header>
+<main id="main">
+<section><div class="w"><h1>Request mediation</h1><p>We reply within three business days. Fields marked "required" must be filled in.</p><p id="msg" role="status"></p>
+<form novalidate>
+<div class="fld"><label for="n">Your name <span class="r">(required)</span></label><input id="n" autocomplete="name" required aria-describedby="ne"><p class="err" id="ne"></p></div>
+<div class="fld"><label for="e">Email <span class="r">(required)</span></label><input id="e" type="email" autocomplete="email" required aria-describedby="ee"><p class="err" id="ee"></p></div>
+<div class="fld"><label for="p">Phone</label><input id="p" type="tel" autocomplete="tel"></div>
+<div class="fld"><label for="l">Language you prefer</label><select id="l"><option>English</option><option>Spanish</option></select></div>
+<div class="fld"><label for="t">What is it about? <span class="r">(required)</span></label><select id="t" required aria-describedby="te"><option value="">Choose one</option><option value="1">Family</option><option value="2">Housing</option><option value="3">Neighbors</option><option value="4">Workplace</option></select><p class="err" id="te"></p></div>
+<div class="fld"><label for="m">What should we know?</label><textarea id="m" rows="5"></textarea></div>
+<button class="btn">Send request</button></form></div></section>
+<script>
+const E={"n":"Enter your name.","e":"Enter an email address, like name@example.com.","t":"Choose what it is about.","sum":"Please fix the highlighted fields.","ok":"Thank you. This is a sample form, so nothing was sent."};
+document.querySelector('form').addEventListener('submit',ev=>{ev.preventDefault();let first=null;
+for(const k of ['n','e','t']){const f=document.getElementById(k),bad=!f.checkValidity();f.parentNode.classList.toggle('bad',bad);f.setAttribute('aria-invalid',bad);document.getElementById(k+'e').textContent=bad?E[k]:'';if(bad&&!first)first=f}
+document.getElementById('msg').textContent=first?E.sum:E.ok;if(first)first.focus();else ev.target.reset()});
+</script></main><footer><div class="w">Sample website. All details are made up.</div></footer></body></html>

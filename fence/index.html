@@ -1,0 +1,45 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Red Clay Fence Co. (sample website)</title>
+<style>
+:root{--ink:#22282b;--clay:#b4441f;--grass:#3f6b3a;--sky:#dbe9ee;--line:#cfd6d8}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font:18px/1.55 "Segoe UI",Verdana,sans-serif;color:var(--ink);background:#fff;padding-bottom:0}
+:focus-visible{outline:3px solid #0b57d0;outline-offset:3px}.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;z-index:9}
+.note{background:var(--ink);color:#fff;font-size:15px;text-align:center;padding:8px 16px}.w{max-width:1140px;margin:auto;padding:0 24px}
+header .w{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:center;padding-block:16px}.logo{font:800 24px "Arial Black","Segoe UI",sans-serif;margin-right:auto}
+.call{font-weight:700;color:var(--clay);text-decoration:none;font-size:20px}
+.btn{display:inline-block;background:var(--clay);color:#fff;border:0;border-radius:6px;padding:14px 26px;font:700 18px "Segoe UI",sans-serif;text-decoration:none;cursor:pointer}.btn:hover{background:#8f3416}
+.hero{background:var(--sky);padding-top:52px}.hero h1{font:800 clamp(36px,6vw,68px)/1.04 "Arial Black","Segoe UI",sans-serif;margin:0 0 14px;max-width:13em;letter-spacing:-.02em}
+.hero p{font-size:21px;margin:0 0 24px;max-width:32em}#pic{display:block;width:100%;height:230px;margin-top:26px}
+section{padding:56px 0}h2{font:800 34px/1.15 "Arial Black","Segoe UI",sans-serif;margin:0 0 8px}h3{margin:0 0 4px;font-size:21px}
+.est{display:grid;grid-template-columns:1.2fr .8fr;gap:44px;margin-top:26px}fieldset{border:0;padding:0;margin:0 0 24px}legend,.lab{font-weight:700;margin-bottom:8px;padding:0;display:block}
+.opt{display:flex;flex-wrap:wrap;gap:10px}.opt label{border:2px solid #7f8b8f;border-radius:6px;padding:10px 16px;cursor:pointer}.opt input{margin-right:8px;accent-color:var(--clay)}.opt label:has(:checked){border-color:var(--clay);background:#fbeee8;font-weight:700}
+input[type=range]{width:100%;accent-color:var(--clay);height:30px}.sum{border-top:6px solid var(--clay);background:#f4f6f6;padding:26px}.sum output{display:block;font:800 38px/1.15 "Arial Black","Segoe UI",sans-serif;margin:4px 0 8px}.sum p{margin:0 0 16px}
+.how{background:var(--ink);color:#fff}.g{display:grid;gap:30px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin-top:22px}.g p{margin:0}
+form{max-width:640px;margin-top:20px;display:grid;gap:16px}form label{font-weight:700}form input,textarea{display:block;width:100%;font:inherit;padding:12px;border:2px solid #7f8b8f;border-radius:6px;margin-top:4px}
+footer{border-top:1px solid var(--line);padding:24px 0 96px;font-size:16px}.bar{display:none}
+@media(max-width:760px){.est{grid-template-columns:1fr}.bar{display:flex;gap:10px;position:fixed;inset:auto 0 0;background:#fff;border-top:1px solid var(--line);padding:10px 16px}.bar .btn{flex:1;text-align:center;padding:12px}.bar .alt{background:var(--ink)}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a><div class="note">Sample website by Lamar Owens. The company, phone number and prices are made up.</div>
+<header><div class="w"><div class="logo">Red Clay Fence Co.</div><a class="call" href="tel:+17705550142">(770) 555-0142</a></div></header>
+<main id="main">
+<div class="hero"><div class="w"><h1>Straight fences, built to stay that way.</h1><p>Wood, chain link and picket fences in North Georgia. See a price range now, then we come measure for free.</p><a class="btn" href="#estimate">See my price</a></div><svg id="pic" preserveAspectRatio="xMidYMax slice" viewBox="0 0 1400 230" role="img" aria-label="Drawing of the fence style you picked"></svg></div>
+<section id="estimate"><div class="w"><h2>What will it cost?</h2><p>Change the choices. The price and the drawing above change with them.</p>
+<div class="est"><div><fieldset><legend>Style</legend><div class="opt"><label><input type="radio" name="s" value="privacy" checked>Wood privacy</label><label><input type="radio" name="s" value="picket">Picket</label><label><input type="radio" name="s" value="chain">Chain link</label></div></fieldset>
+<fieldset><legend>Gates</legend><div class="opt"><label><input type="radio" name="g" value="0">None</label><label><input type="radio" name="g" value="1" checked>1</label><label><input type="radio" name="g" value="2">2</label></div></fieldset>
+<label class="lab" for="ft">Length: <span id="ftv">150</span> feet</label><input id="ft" type="range" min="40" max="500" step="10" value="150"></div>
+<div class="sum"><b>Estimated price</b><output id="price" for="ft"></output><p>The final price depends on slope, soil and old fence removal.</p><a class="btn" href="#quote">Get a free visit</a></div></div></div></section>
+<section class="how"><div class="w"><h2>How it goes</h2><div class="g"><div><h3>We measure</h3><p>A short visit. You get one written price.</p></div><div><h3>We mark the lines</h3><p>Utility lines are marked before anyone digs.</p></div><div><h3>We build and clean up</h3><p>Posts set in concrete, scraps hauled away.</p></div></div></div></section>
+<section id="quote"><div class="w"><h2>Get a free visit</h2><p id="ok" role="status"></p><form><label>Your name<input autocomplete="name" required></label><label>Phone<input type="tel" autocomplete="tel" required></label><label>About your yard<textarea id="job" rows="3"></textarea></label><div><button class="btn">Ask for a visit</button></div></form></div></section>
+</main><footer><div class="w">Sample website. Prices are examples only.</div></footer>
+<div class="bar"><a class="btn alt" href="tel:+17705550142">Call</a><a class="btn" href="#quote">Free visit</a></div>
+<script>
+const P={privacy:[28,42,'wood privacy'],picket:[22,34,'picket'],chain:[15,24,'chain link']},gate=[250,450],$=i=>document.getElementById(i),v=n=>document.querySelector('[name='+n+']:checked').value;
+function draw(s){let o='<rect y="188" width="1400" height="42" fill="#3f6b3a"/>';
+if(s==='privacy'){for(let x=0;x<1400;x+=28)o+='<path d="M'+x+' 200V46l5-6h16l5 6v154z" fill="'+['#b9824f','#c08a56','#b27a47'][x/28%3]+'"/>';o+='<path d="M0 66h1400v7H0zM0 170h1400v7H0z" fill="#8a5c33"/>'}
+if(s==='picket'){o+='<path d="M0 112h1400v10H0zM0 164h1400v10H0z" fill="#e9eceb"/>';for(let x=10;x<1400;x+=40)o+='<path d="M'+x+' 200V96l11-16 11 16v104z" fill="#fff" stroke="#c4cccd"/>'}
+if(s==='chain'){let d='';for(let x=-160;x<1400;x+=20)d+='M'+x+' 200l140-140M'+x+' 60l140 140';o+='<path d="'+d+'" stroke="#87949a" stroke-width="2" fill="none"/><path d="M0 57h1400v7H0z" fill="#5f6c72"/>';for(let x=40;x<1400;x+=165)o+='<path d="M'+x+' 50h10v154h-10z" fill="#5f6c72"/>'}
+$('pic').innerHTML=o}
+function go(){const s=v('s'),g=+v('g'),f=+$('ft').value,r=i=>'$'+(Math.round((P[s][i]*f+gate[i]*g)/50)*50).toLocaleString('en-US');$('ftv').textContent=f;$('price').textContent=r(0)+' to '+r(1);
+$('job').value='About '+f+' feet of '+P[s][2]+' fence, '+(g===0?'no gates':g===1?'1 gate':'2 gates')+'.';draw(s)}
+document.querySelectorAll('#estimate input').forEach(e=>e.addEventListener('input',go));go();
+document.querySelector('form').addEventListener('submit',e=>{e.preventDefault();$('ok').textContent='Thank you. This is a sample form, so nothing was sent.'});
+</script></body></html>

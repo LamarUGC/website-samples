@@ -1,0 +1,54 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Pine Harbor History Museum (sample website)</title>
+<style>
+:root{--ink:#1c1a17;--ox:#7a1f1f;--paper:#f3efe6;--card:#fffdf7;--line:#c9bfa9}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.6 Constantia,Cambria,Georgia,serif}
+a{color:var(--ox)}:focus-visible{outline:3px solid #0b57d0;outline-offset:3px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;background:#fff;padding:8px 14px;z-index:5}
+.note{background:var(--ink);color:#fff;font-size:15px;text-align:center;padding:8px 16px}
+.w{max-width:1140px;margin:auto;padding:0 24px}header .w{display:flex;flex-wrap:wrap;gap:8px 26px;align-items:baseline;padding-block:20px;border-bottom:3px double var(--ink)}
+.logo{font-size:23px;font-weight:700;margin-right:auto}nav{display:flex;flex-wrap:wrap;gap:4px 24px}nav a{color:var(--ink);text-decoration:none;padding:5px 0}nav a:hover{text-decoration:underline}
+.hero{display:grid;grid-template-columns:1fr 1fr;gap:44px;align-items:center;padding-block:60px}
+h1{font-size:clamp(38px,5.6vw,66px);line-height:1.04;margin:0 0 18px;font-weight:400}.hero p{font-size:20px;margin:0 0 24px}
+.btn{display:inline-block;background:var(--ox);color:#fff;border:0;padding:12px 24px;font:inherit;text-decoration:none;cursor:pointer}
+.hero svg{width:100%;height:auto;border:10px solid var(--card);box-shadow:0 2px 14px #0003}
+section{padding:58px 0}h2{font-size:36px;font-weight:400;line-height:1.15;margin:0 0 10px}h3{margin:0;font-size:20px;line-height:1.3}
+.tools{display:flex;flex-wrap:wrap;gap:16px;align-items:end;margin:22px 0 10px}.tools label{display:block;font-size:16px;margin-bottom:3px}
+input,select{font:inherit;padding:10px 12px;border:1px solid #6f6653;background:var(--card);color:inherit}#q{width:min(420px,80vw)}
+#count{margin:0 0 18px}.cards{list-style:none;padding:0;margin:0;display:grid;gap:22px;grid-template-columns:repeat(auto-fill,minmax(300px,1fr))}
+.cards li{background:var(--card);border:1px solid var(--line);padding:20px 22px;border-top:6px solid var(--ox)}.cards p{margin:8px 0 0;font-size:17px}.num{font:15px Consolas,monospace;color:#5c5342}
+.white{background:var(--card)}.ev{display:grid;grid-template-columns:170px 1fr;gap:4px 24px;border-top:1px solid var(--line);padding:18px 0}.ev p{margin:0}
+.visit{display:grid;gap:30px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}.visit p{margin:4px 0 0}footer{background:var(--ink);color:#fff;padding:24px 0;font-size:16px}
+@media(max-width:780px){.hero{grid-template-columns:1fr;padding-block:38px}.ev{grid-template-columns:1fr}}
+</style></head><body>
+<a class="skip" href="#main">Skip to content</a><div class="note">Sample website by Lamar Owens. The museum, its collection and its events are made up.</div>
+<header><div class="w"><div class="logo">Pine Harbor History Museum</div><nav aria-label="Main"><a href="#archive">Archive</a><a href="#events">Events</a><a href="#visit">Visit</a></nav></div></header>
+<main id="main">
+<div class="w hero"><div><h1>The town, kept by the people who lived it.</h1><p>Letters, tools, recordings and maps, given by local families and open to anyone.</p><a class="btn" href="#archive">Search the archive</a></div>
+<svg viewBox="0 0 560 420" role="img" aria-label="Drawing of a harbor with a lighthouse and two boats"><path fill="#e2d6bd" d="M0 0h560v420H0z"/><circle cx="410" cy="110" r="44" fill="#f7efdc"/><path d="M0 235q90-60 190-34t180-10 190 20v80H0z" fill="#8d9a86"/><path d="M0 262h560v158H0z" fill="#4f6b73"/><path d="M118 262l14-128h36l14 128z" fill="#fffdf7"/><path d="M127 182h46l3 28h-52z" fill="#7a1f1f"/><path d="M126 112h48v22h-48z" fill="#1c1a17"/><path d="M120 112l30-24 30 24z" fill="#7a1f1f"/><path d="M290 330h120l-18 30h-84z" fill="#1c1a17"/><path d="M346 326V226l54 100z" fill="#fffdf7"/><path d="M340 326v-80l-40 80z" fill="#e2d6bd"/><path d="M440 296h70l-11 18h-48z" fill="#7a1f1f"/><path d="M473 293v-58l32 58z" fill="#fffdf7"/><path d="M40 390h110M200 398h150M400 386h120" stroke="#8fa6ab" stroke-width="4"/></svg></div>
+<section id="archive" class="white"><div class="w"><h2>Search the archive</h2><p>Try "boat", "school" or "1920".</p>
+<div class="tools"><div><label for="q">Search words</label><input id="q" type="search"></div><div><label for="k">Type</label><select id="k"><option value="">All types</option><option>Photograph</option><option>Letter</option><option>Recording</option><option>Object</option><option>Map</option></select></div></div>
+<p id="count" role="status"></p><ul class="cards" id="list"></ul></div></section>
+<section id="events"><div class="w"><h2>Coming up</h2>
+<div class="ev"><b>March 6, 2027</b><div><h3>Bring a photo, tell a story</h3><p>We scan your family pictures and you keep the originals.</p></div></div>
+<div class="ev"><b>March 20, 2027</b><div><h3>Walk the old waterfront</h3><p>A flat one mile walk with benches along the way.</p></div></div>
+<div class="ev"><b>April 10, 2027</b><div><h3>Teachers' afternoon</h3><p>Free lesson packs for grades three to eight.</p></div></div></div></section>
+<section id="visit" class="white"><div class="w"><h2>Visit</h2><div class="visit"><div><h3>Hours</h3><p>Wednesday to Sunday, 10 to 4</p></div><div><h3>Admission</h3><p>Free. Donations keep the lights on.</p></div><div><h3>Access</h3><p>Step free entrance, large print guides and captioned recordings.</p></div></div></div></section>
+</main><footer><div class="w">Sample website. Nothing here refers to a real place or person.</div></footer>
+<script>
+const items=[
+["1911.004","Photograph","1911","Boat crews at the town dock","Eleven people beside two fishing boats. Three have been named by their families."],
+["1918.021","Letter","1918","Letter home from a harbor pilot","Four pages about winter ice and the price of coal."],
+["1924.010","Photograph","1924","First class at the new school","The whole school, outside, on opening day."],
+["1927.002","Map","1927","Hand drawn map of the waterfront","Shows every shop and who ran it."],
+["1936.015","Object","1936","Net maker's needle","Carved from maple and worn smooth from use."],
+["1952.007","Letter","1952","Notice of the last ferry","Posted at the landing the week the bridge opened."],
+["1978.030","Recording","1978","A cook remembers the cannery","Twenty two minutes, with a written transcript."],
+["1984.012","Recording","1984","Songs from the school choir","A cassette recorded in the old school hall."],
+["2003.001","Object","about 1920","Cannery time clock","Still keeps time when it is wound."]];
+const q=document.getElementById('q'),k=document.getElementById('k'),list=document.getElementById('list'),count=document.getElementById('count');
+function show(){const words=q.value.toLowerCase().split(/\s+/).filter(Boolean);
+const hit=items.filter(i=>(!k.value||i[1]===k.value)&&words.every(w=>i.join(' ').toLowerCase().includes(w)));
+list.replaceChildren(...hit.map(i=>{const li=document.createElement('li');const add=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;e.textContent=x;li.append(e)};add('div','num',i[0]+'  '+i[1]+', '+i[2]);add('h3','',i[3]);add('p','',i[4]);return li}));
+count.textContent=hit.length?hit.length+(hit.length===1?' item':' items'):'Nothing matches. Try fewer words or another type.'}
+q.addEventListener('input',show);k.addEventListener('change',show);show();
+</script></body></html>
